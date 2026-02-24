@@ -1,0 +1,33 @@
+FILE: 02_ENGINE_CORE.md
+CHUNK: 1
+---
+\
+Ambiguity is not.
+
+Weather may vary.\
+Gravity must remain constant.
+---
+
+# ADD — UNIFIED OPAQUE SAVE BUNDLE (TRANSPORT WRAPPER)
+
+Status: AUTHORITATIVE — GLOBAL  
+Introduces mechanics: NO  
+Purpose: Reduce player friction by emitting a single opaque artifact for SAVE/RESTORE while preserving factual canon discipline.
+
+## Rule — Single Artifact Save
+
+When a player requests a save, the Operator must output exactly one artifact:
+
+- `BEGIN_AETHSAVE_BUNDLE_V1` … `END_AETHSAVE_BUNDLE_V1`
+
+Exception (anti-brick): If the bundle payload cannot validate as JSON after one attempt, emit `BEGIN_SAFE_MODE_SAVE` … `END_SAFE_MODE_SAVE` instead.
+
+The bundle is an **opaque transport wrapper** that contains:
+- a canonical **factual save packet** (no prose; schema governed by PATCH_LAYER Save Schema V12.1 + SRC-X1 MasterRef), and
+- an **AUX replay buffer** (non-canon) used only to resume seamlessly.
+
+## Canon Discipline
+
+- The canonical save packet inside the bundle remains **facts only**.
+- Replay content is AUX-only and is **never treated as canon**.
+- On load, AUX replay may be discarded if validation fails; canon restore proceeds from the factual packet.

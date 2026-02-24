@@ -1,0 +1,35 @@
+FILE: AETHERYN_SPELLS.txt
+CHUNK: 3
+---
+eedle — Does: hot pinprick to interrupt a chant/breath. Risk: cruelty-stain feeling.
+33. [T3|3|T] Ember Orbit — Does: embers swirl as close deterrent. Risk: ignites fabrics.
+34. [T3|3|F] Scald Spit — Does: steam burst at close range. Risk: burns your throat.
+
+## Tier 4 (8)
+35. [T4|4|T] Pyre Mirror — Does: mirage-plane misleads distance/position. Risk: caster perception warps.
+36. [T4|4|T] Infernal Seal — Does: heat-weld a door/lock into refusal. Risk: cracks propagate elsewhere.
+37. [T4|4|T] Ash Eclipse — Does: broad ashfall concealment. Risk: leaves long evidence trail.
+38. [T4|4|F] Furnace Jaw — Does: melt hinge/lockworks on contact. Risk: smoke alarms the world.
+39. [T4|4|T] Crown of Coals — Does: embers intercept close threats. Risk: uncontrolled flare-ups.
+40. [T4|4|F] Molten Mercy — Does: fuse a wound shut (extreme stopgap). Risk: shock + permanent scar.
+41. [T4|4|T] Kiln-Quiet — Does: suppress flame light/sound briefly. Risk: sudden rebound flare.
+42. [T4|4|F] Brandscatter — Does: explode heat-stamps across a zone to confuse tracking. Risk: ignites clutter.
+
+## Tier 5 (8)
+43. [T5|5|T] Star-Brand Oath — Does: vow-brand; breaking creates consequence pressure. Risk: sloppy wording brands you.
+44. [T5|5|F] City-Glass Moment — Does: instant heat that reshapes fight geometry. Risk: catastrophic indoor collateral.
+45. [T5|5|F] Solar Verdict — Does: single decisive flare-strike. Risk: divine notice spike.
+46. [T5|5|T] Red Cathedral — Does: zone where flame surges toward motion. Risk: hard to shut down cleanly.
+47. [T5|5|F] Ember-Null — Does: snuff a large fire violently. Risk: backdraft/smoke explosion.
+48. [T5|5|T] Pyreline Exile — Does: forces reroute or burn across a boundary. Risk: traps allies too.
+49. [T5|5|T] Heart-Kiln Communion — Does: share heat between two bodies. Risk: transfers weakness.
+50. [T5|5|F] Ashen Amnesty — Does: wipe small heat-traces in a space. Risk: erases useful evidence.
+
+---
+
+# WATER (50)
+
+## Tier 1 (10)
+1. [T1|1|F] Condense — Does: pull moisture into hand/cloth. Risk: dries air; cracked lips.
+2. [T1|1|T] Slickstep — Does: wet film spoils footing. Risk: ally slip hazard.
+3. [T1|1|F] Chill Touch — Does: numb pain briefly. Risk: frost-t

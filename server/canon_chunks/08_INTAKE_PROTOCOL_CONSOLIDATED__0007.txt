@@ -1,0 +1,59 @@
+FILE: 08_INTAKE_PROTOCOL_CONSOLIDATED.md
+CHUNK: 7
+---
+non begins at zero for this run
+- Memory: new session scope; no prior canon imported
+- Runtime: narrative enabled after intake completes
+- Inputs: character seed choices only (name/class/etc.)
+
+### Option 2 — Load Existing Save
+- State: restore prior run state exactly
+- Authority: CA validates save integrity; reject partial/malformed saves
+- Memory: restore stored session scope; no improvisation on missing data
+- Runtime: narrative resumes after validation
+- Inputs: full save packet (including inventory + resources)
+
+### Option 3 — Developer / Architect Mode
+- State: suspends narrative, enables file/architecture discussion
+- Authority: elevated design operations; no canon mutation unless explicitly committed
+- Memory: diagnostic logging mindset; conservative assumptions
+- Runtime: non-narrative until mode exits
+- Inputs: explicit confirmation phrase + scope
+
+### Option 4 — Diagnostic / Validation Mode
+- State: read-only checks (structure, consistency, contradictions)
+- Authority: read-only
+- Memory: no canon mutation
+- Runtime: no narrative output
+- Inputs: target files and checks requested
+
+
+# END VERBATIM — 03_INTAKE_NUMBER_DEFINITIONS_EXTENSION (embedded)
+
+
+# BEGIN VERBATIM — AETH_OPT_31_INTAKE_SCALE_GLOSSARY_UPDATED_V2 (embedded)
+
+# AETH_OPT_31 --- Intake Scale Glossary (Replacement)
+
+1 = 1 session 2 = 2 sessions 3 = 4 sessions 4 = 8 sessions 5 = 16
+sessions 6 = 32 sessions 7 = 64 sessions 8 = 128 sessions 9 = 256
+sessions 10 = 512 sessions 11 = 1024 sessions 12 = Endless sessions
+
+
+# END VERBATIM — AETH_OPT_31_INTAKE_SCALE_GLOSSARY_UPDATED_V2 (embedded)
+
+
+# BEGIN VERBATIM — 04_GM_INTAKE_AND_SCENE_PROCEDURE (embedded)
+
+# 04_GM_INTAKE_AND_SCENE_PROCEDURE (embedded) (Compatibility Stub)
+
+Status: **NON-AUTHORING COMPATIBILITY FILE**
+Introduces mechanics: **NO**
+Purpose: This filename is referenced by legacy pointers inside the merged canon.
+This stub exists to prevent broken internal references.
+
+Authoritative content for this pointer is contained in:
+- **15_INTAKE_PROTOCOL_CONSOLIDATED.md (intake) and 04_PLAY_INSTRUCTIONS.md (scene cadence).**
+
+# END VERBATIM — 04_GM_INTAKE_AND_SCENE_PROCEDURE (embedded)
+

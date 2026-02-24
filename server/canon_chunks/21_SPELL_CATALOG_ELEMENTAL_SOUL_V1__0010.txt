@@ -1,0 +1,35 @@
+FILE: 21_SPELL_CATALOG_ELEMENTAL_SOUL_V1.md
+CHUNK: 10
+---
+llar — Does: raise one massive support column. Risk: buckles neighbors.
+46. [T5|5|F] Graveseam Verdict — Does: fissure snap-line opens briefly. Risk: irreversible terrain harm.
+47. [T5|5|T] Iron Vow — Does: bind duty into an object. Risk: object becomes curse-vector.
+48. [T5|5|T] Ore-Witching — Does: hidden metal caches “answer” faintly. Risk: attracts thieves.
+49. [T5|5|F] Stone-Nulled Blade — Does: deaden a weapon edge into bluntness. Risk: snaps weapon.
+50. [T5|5|T] Bedrock Mercy — Does: stabilize collapsing ground under allies. Risk: caster petrification.
+
+---
+
+# SOUL (50)
+
+## Tier 1 (10)
+1. [T1|1|F] Pulse Stitch — Does: stop bleeding; stabilize surface trauma. Risk: pain rebound.
+2. [T1|1|T] Quiet Vein — Does: lower panic response briefly. Risk: emotional whiplash.
+3. [T1|1|T] Name-Thread — Does: sense anchored vs performed identity. Risk: false certainty.
+4. [T1|1|F] Borrowed Breath — Does: share air briefly. Risk: contamination transfer.
+5. [T1|1|T] Hand Steady — Does: damp tremor for fine work. Risk: shakes after.
+6. [T1|1|T] Hearth Recall — Does: summon calming memory image. Risk: memory bruise.
+7. [T1|1|F] Wound Hush — Does: mute pain scream to prevent shock spiral. Risk: hidden worsening.
+8. [T1|1|T] Bond Ping — Does: feel strain/distance on a bond. Risk: obsession loop.
+9. [T1|1|T] Eye of Mercy — Does: read pain level in a body. Risk: empathic overload.
+10. [T1|1|F] Sigh Theft — Does: steal a breath-timing moment (interrupt). Risk: cruelty-stain feeling.
+
+## Tier 2 (12)
+11. [T2|2|T] Grief Anchor — Does: anchor emotion to a memory. Risk: intrusive echoes.
+12. [T2|2|T] Stillhand — Does: steady spasm/tremor. Risk: strain spike if chained.
+13. [T2|2|F] Hearthbound Whisper — Does: message along a genuine bond. Risk: warps if bond is poisoned.
+14. [T2|2|T] Sorrow Veil — Does: mute rage/panic spikes in an area. Risk: mutes resolve too.
+15. [T2|2|F] Pain Trade — Does: move pain between willing targets. Risk: consent wobble backlash.
+16. [T2|2|T] Nameweight — Does: make a true claim carry presence. Risk: punishes false claim.
+17. [T2|2|T] Vigil Wake — Does: keep someone conscious briefly. Risk: crash after.
+18. [T2|2|T] Memory Pin — Does: hold one detail agai

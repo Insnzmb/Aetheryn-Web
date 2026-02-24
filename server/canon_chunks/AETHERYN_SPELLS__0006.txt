@@ -1,0 +1,37 @@
+FILE: AETHERYN_SPELLS.txt
+CHUNK: 6
+---
+epage freezes). Risk: cracks pipes/stone.
+46. [T5|5|F] Floodgate Moment — Does: instant surge from nearby sources. Risk: uncontrolled overflow.
+47. [T5|5|T] Tide Oath — Does: promise sealed by shared water. Risk: betrayal rebounds hard.
+48. [T5|5|T] Ocean Mirror — Does: reveal hidden motion via rippling reflection. Risk: hallucinated ripples.
+49. [T5|5|F] Brine Tithe — Does: rip salt from ink/wards to spoil them. Risk: dehydration crash.
+50. [T5|5|T] Mercy Current — Does: carry a body gently through danger. Risk: pulls you too.
+
+---
+
+# AIR (50)
+
+## Tier 1 (10)
+1. [T1|1|F] Gust Nudge — Does: short air-push. Risk: dust/ember blowback.
+2. [T1|1|F] Whisper Cut — Does: thin slice severs rope/cloth. Risk: wild cut line.
+3. [T1|1|T] Feather Draft — Does: slow a fall briefly. Risk: not a negation.
+4. [T1|1|T] Scent Lift — Does: separate smells for tracking. Risk: migraine overload.
+5. [T1|1|F] Static Tick — Does: tiny shock disrupts grip. Risk: arcs to metal.
+6. [T1|1|T] Wind Thread — Does: feel airflow leaks/hidden doors. Risk: false currents.
+7. [T1|1|T] Ear-Cup — Does: dampen one direction of sound. Risk: miss other threats.
+8. [T1|1|F] Sail Tug — Does: yank cloth/strap at range. Risk: pulls wrong target.
+9. [T1|1|T] Breath Spare — Does: ease breathing in smoke briefly. Risk: oxygen debt after.
+10. [T1|1|F] Blink Breeze — Does: distraction gust breaks eye contact. Risk: reveals caster.
+
+## Tier 2 (12)
+11. [T2|2|T] Sound Dampen — Does: muffle an area. Risk: teamwork suffers.
+12. [T2|2|F] Windhook — Does: nudge projectile off-course. Risk: redirects into ally.
+13. [T2|2|F] Storm Needle — Does: pressure+static sting to nerves. Risk: heart rhythm stress.
+14. [T2|2|F] Draftstep — Does: burst reposition. Risk: slam into hazards.
+15. [T2|2|T] Ventriloquy Whorl — Does: throw a voice around a corner. Risk: echo betrays you.
+16. [T2|2|T] Airlock Palm — Does: seal a gap from gas/smoke. Risk: pressure pop.
+17. [T2|2|T] Static Veil — Does: hair-raising field spoils fine aim. Risk: ignites powder dust.
+18. [T2|2|F] Wing-Shear — Does: lateral gust breaks balance. Risk: topples allies too.
+19. [T2|2|F] Pressure Kiss — Does: ear-pop pain burst. Risk: permanent injury possibility.
+20.

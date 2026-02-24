@@ -1,0 +1,35 @@
+AETHERYN CANON INDEX (READ THIS FIRST)
+
+Authority / Load Order (highest to lower):
+01. 01_MASTER_CANON_RULE.md
+02. 02_ENGINE_CORE.md
+03. 03_GM_OPERATIONS.md
+04. 06_PATCH_LAYER.md
+05. 07_OPERATOR_LOCKDOWN_PATCH.md
+06. 15_AUTOMATIC_DRIFT_DETECTION.md
+07. 08_INTAKE_PROTOCOL_CONSOLIDATED.md
+08. 09_PLAY_INSTRUCTIONS.md
+09. 10_SAVE_SYSTEM.md
+10. 11_WORLD_LORE_HISTORY.md
+11. 12_GODSLAYER_EVENT_AMENDMENT.md
+12. 18_ECOLOGICAL_CONTINUITY_OF_AETHERYN.md
+13. 19_MONSTER_DOCTRINE_OF_AETHERYN.md
+14. 13_TECH_CATALOG.md
+15. 21_SPELL_CATALOG_ELEMENTAL_SOUL_V1.md
+16. 22_SPELL_CATALOG_AETHER_V1.md
+17. 17_RUNTIME_START.md
+18. AETHERYN_CONSOLIDATED_AMENDMENT.md
+19. AETHERYN_CORE_RULES_ENGINE.txt
+20. AETHERYN_RUNTIME_PLAYER_LOCKED.txt
+21. AETHERYN_SPELLS.txt
+22. AETHERYN_WORLD_LORE_TECH.txt
+23. 20_RELEASE_MANIFEST.md
+
+How to use chunks:
+- All canon files are split into small chunks in server/canon_chunks/.
+- The ruleskeeper retrieves the most relevant chunks per player action.
+- If canon is silent, resolve conservatively; do not invent new systems.
+
+Chunk retrieval rule:
+- Use player input + current canon tokens as query.
+- Load top chunks (default 6) and obey them as binding where they apply.

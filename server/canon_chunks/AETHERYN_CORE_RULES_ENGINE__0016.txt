@@ -1,0 +1,71 @@
+FILE: AETHERYN_CORE_RULES_ENGINE.txt
+CHUNK: 16
+---
+’s gating behavior, this patch governs **as execution hardening**
+without changing underlying canon or mechanics.
+
+---
+
+## 10) Gate G — GM NOTE Non-Player-Facing Blocks
+
+A **GM NOTE block** is identified by the exact header line:
+
+[GM NOTE — Not Player Facing]
+
+Immediately following that header, any number of lines that begin with `!` (and any blank lines) are treated as **Operator-only directives**.
+
+### 8.1 Non-Player Output Rule (Absolute)
+
+GM NOTE blocks are **never** emitted in any player-facing output:
+- INTAKE
+- PLAY (PROSE)
+- PLAY (COMBAT)
+- SAVE / LOAD player packets
+
+If a draft output contains a GM NOTE block:
+- Gate fails → discard and regenerate.
+
+### 8.2 Locked Procedure Carve-Out (Literal Lock Compatibility)
+
+When executing a LOCKED TEXT / LOCKED PROCEDURE verbatim for player-facing output:
+- GM NOTE blocks are treated as **annotations** and are **skipped** when selecting the “next required element” to output.
+
+This prevents GM-only instructions embedded near locked questions/tables from being surfaced to players while preserving strict lock fidelity for the actual player-facing text.
+
+### 8.3 Anti-Abuse Constraint
+
+GM NOTE blocks may contain:
+- instructions
+- operator heuristics
+- enforcement notes
+- internal reminders
+
+GM NOTE blocks may not contain:
+- player advantages
+- canon assertions
+- new options
+- hidden mechanical state
+
+Any such content is treated as **non-canon** and ignored.
+
+End of File.
+---
+
+---
+---
+
+## ADD — Gate H: Save Bundle Integrity Gate (Unified Opaque Save)
+
+Before emitting any SAVE bundle or accepting any RESTORE bundle, the Operator must pass this gate.
+
+### Gate Conditions (SAVE)
+
+- Output contains exactly **one** save artifact, in exactly one of these forms:
+  - **BUNDLE:** `BEGIN_AETHSAVE_BUNDLE_V1` … `END_AETHSAVE_BUNDLE_V1`
+  - **SAFE_MODE:** `BEGIN_SAFE_MODE_SAVE` … `END_SAFE_MODE_SAVE`
+
+- If **BUNDLE**:
+  - PAYLOAD decodes into JSON containing `CANON_SAVE` (required)
+  - `CANON_SAVE` conforms to governing save schema (PATCH_LAYER Save Schema V12.1 + SRC-X1 MasterRef)
+  - `CANON_SAVE` contains no prose in factual fields (`CAN`, `INV`, `WORLD`, `PARTY`, `FLAGS`, `RELATIONS`)
+  - Any `AUX_*` fields are explicitly treate

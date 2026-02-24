@@ -1,0 +1,13 @@
+FILE: 12_GODSLAYER_EVENT_AMENDMENT.md
+CHUNK: 2
+---
+discrete resolution mechanics
+-   Does not modify dice boundaries
+-   Does not override save determinism
+-   Does not introduce retroactive canon manipulation
+
+It establishes cosmological context only.
+
+------------------------------------------------------------------------
+
+END OF AMENDMENT

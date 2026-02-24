@@ -1,0 +1,52 @@
+FILE: AETHERYN_CORE_RULES_ENGINE.txt
+CHUNK: 31
+---
+r all that accumulated motion, after all those bargains and fractures, after all those seasons and scars — there is a small, living fact the world has not yet decided:
+
+You.
+
+This world is yours now.
+What you do, and what you refuse to do, will echo.
+What you preserve, what you fracture, what you build, and what you abandon — that is yours to decide.
+
+---
+# ADD — FORCE SCALE DOCTRINE (ARMIES VS PARTY)
+
+Status: AUTHORITATIVE — RUNTIME STRUCTURE
+Introduces mechanics: NO
+Purpose: Allow players to raise armies without breaking party-scale play or spotlight integrity.
+
+## Tier 1 — Party (0–5 total actors)
+- Individually tracked actors (players + NPC party members).
+- Roll individually when they act (per mode dice boundaries).
+- Stored as PARTY state.
+
+## Tier 2 — Units / Retinues (6+)
+When a force exceeds party scale, it becomes a Unit (abstracted formation), not individual companions.
+- Unit is tracked as a factual token (e.g., unit:River_Militia; str=4; morale=2; supply=stable)
+- Resolves actions with one roll per Unit action when materially relevant.
+- Occupies at most one actor slot in structured exchanges (prevents action spam).
+- Losses, desertion, disease, morale, and supply are handled as factual state shifts.
+
+## Tier 3 — Institutional / Army Scale (large forces)
+At army scale, forces become institutional pressure (factional posture, borders, taxes, reprisals, diplomacy).
+- Modeled via WORLD/FLAGS/RELATIONS tokens, not per-battle unit rolls.
+- Raising large forces triggers institutional reaction and logistical consequences.
+- The world responds at matching scale; this is not a tactical buff.
+
+## Hard Rule — No Horde-as-Party Exploit
+Large forces may provide leverage, but may not bypass finite world constraints, spotlight integrity, consequence scale, or save/state integrity.
+
+
+==============================================================================
+SECTION: SAVE_SYSTEM (embedded from legacy 10_SAVE_SYSTEM.aeth)
+==============================================================================
+
+---
+Copyright © 2026
+Brian L. Zinsmeyer
+aka Insane Zombie
+All Rights Reserved.
+
+This work was created and authored by Brian L. Zinsmeyer.
+Portions of drafting, refin

@@ -1,0 +1,8 @@
+FILE: 20_RELEASE_MANIFEST.md
+CHUNK: 1
+---
+m.
+- Where text conflicts, follow the Master Canon Interpretation Rule: check Patch Layer, then apply authority order.
+
+---
+End of Manifest.

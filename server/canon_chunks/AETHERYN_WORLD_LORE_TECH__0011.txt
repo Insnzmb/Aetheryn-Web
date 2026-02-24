@@ -1,0 +1,56 @@
+FILE: AETHERYN_WORLD_LORE_TECH.txt
+CHUNK: 11
+---
+olatile]**: On a bad mishap, harms the user or nearby environment (details are item-specific).
+- **[Crisis]**: Behavior shifts under high Crisis (explicitly described on the item).
+
+---
+
+## Universal Item Discipline (Binding)
+
+1) **No permanent dice changes.** Items never change dice size.
+2) **No stacking flat bonuses.** If multiple items could apply, only the single strongest applies.
+3) **Narrow leverage only.** If an item shifts odds, it does so in a tight context (one action type) and is always paired with a cost, risk, or limitation.
+4) **Facts over vibes.** Inventory entries should be factual tokens (`inv:Item=Qty`, `tag:...`), not prose.
+
+**Margin Shift Notation (when used):** `MS:+1` means “treat the final Margin as +1” in the specific context named. MS never stacks with any other MS.
+
+---
+
+## Standard Gear (Tech)
+
+1. **Sun-Spark Lantern** — [Light 30ft] [Fuel: Oil]  
+   Reveals residue smears and fine particulate ash that normal light hides.
+
+2. **Iron-Ration Brick** — [Consumable] [3 Uses]  
+   Removes `cond:Hungry` for one day per use. Tastes like regret.
+
+3. **Climbing Pitons** — [Gear]  
+   Grants permission to attempt climbs that would otherwise be “no.” If a climb would result in a fall, you may convert it to a hang + `cond:Strained` **once per scene**.
+
+4. **Filter-Mask** — [Gear]  
+   Negates inhaled toxins/spores (does not protect against skin contact).
+
+5. **Signal Flare** — [Consumable]  
+   Visible for miles. Also visible to things you’d rather not meet.
+
+6. **Healer’s Kit** — [Gear] [5 Uses]  
+   Stabilize a dying ally without a roll. Does not restore lost vitality.
+
+7. **Crowbar** — [Gear]  
+   **MS:+1** on a single “force-open / pry” action. Loud.
+
+8. **Oil Flask** — [Consumable] [Volatile]  
+   Creates a burning surface (GM adjudicates as a hazard zone). Mishap: splash-back.
+
+9. **Whetstone** — [Consumable] [1 Use]  
+   The next weapon strike that hits gains **MS:+1**. Cannot be stacked with other MS.
+
+10. **Bedroll** — [Gear]  
+   Prevents `cond:Exhausted` from “sleeping rough” in normal weather (does not override extreme cold, injury, or fear conditions).
+
+---
+
+## Relics (Tier I & II)
+
+Relics always include an explicit **Cost**. Any n

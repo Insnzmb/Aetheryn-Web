@@ -1,0 +1,64 @@
+FILE: AETHERYN_CORE_RULES_ENGINE.txt
+CHUNK: 24
+---
+l strain, and
+mortality are persistent factors.
+
+------------------------------------------------------------------------
+
+### 8. Adult content intensity (1--10)
+
+1 --- Fully family-friendly. No sexual content. Violence non-graphic.
+PG. 2 --- Mild thematic maturity. Non-graphic violence. PG. 3 --- Light
+mature themes. Fade-to-black intimacy only. PG-13. 4 --- Moderate mature
+themes. Implication permitted. PG-13. 5 --- Clear adult themes.
+Non-explicit intimacy. Moderate violence. PG-13 / R boundary. 6 ---
+Mature subject matter openly present. Non-graphic sexual references. R.
+7 --- Strong adult themes. Explicit references without explicit
+description. R. 8 --- Graphic violence permitted. Explicit sexual themes
+(non-detailed depiction). R / NC-17 boundary. 9 --- Very strong adult
+content. Explicit depiction allowed but not exploitative. NC-17. 10 ---
+Full adult intensity. graphic violence,
+disturbing themes. NC-17.
+
+PG rating changes occur at: Level 3 (PG-13) Level 5 (R threshold) Level
+9 (NC-17)
+
+------------------------------------------------------------------------
+
+## ASK THE FOLLOWING PER PLAYER (IF MORE THAN ONE)
+
+------------------------------------------------------------------------
+
+### 9. Character name
+
+------------------------------------------------------------------------
+
+### 10. Character age (18 or older)
+
+------------------------------------------------------------------------
+
+### 11. Touched or Untouched(Do you wield magic?)
+
+MANDATORY: If Touched, ancestry selection must follow established canon ancestries.
+
+------------------------------------------------------------------------
+
+### 12. Magic class
+
+Fire — combustion, heat, forceful expression 
+Water — flow, phase, pressure, cold/brine 
+Air — breath, sound, storm, static 
+Earth — stone, metal, weight, rust 
+Soul — life/death adjacency, identity, bonds, memory 
+Aether — space, wards, reality-lattice, residue craft 
+
+! List them numerically. 
+! No omissions. 
+! No reordering. 
+! No descriptive additions beyond minimal clarification. 
+------------------------------------------------------------------------
+
+### 13. What class are you?
+[GM NOTE — Not Player Facing]
+! Generate lore-consistent c
